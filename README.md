@@ -6,11 +6,10 @@
 
 ## О курсе
 
-* Курс по выбору для студентов кафедры ПИР, читается совместно с кафедрой ММП ВМК МГУ
+* Курс по выбору для студентов кафедры ПИР
 * Отчётность: зачёт
 * Время проведения: **по вторникам, лекции в 10:30–12:05, семинары в 12:15–13:50**
 * Формат проведения: онлайн, ссылка для подключения в чате курса. Иногда возможны очные занятия по желанию студентов
-* Записи занятий выкладываются на канале кафедры ММП
 
 Курс во многом основан на:
 
@@ -18,7 +17,7 @@
 
 [Efficient AI Models course by Skoltech](https://github.com/On-Point-RND/Efficient-AI-Models)
 
-Материалы прошлой итерации курса на ВМК МГУ:
+Материалы прошлой итерации курса:
 
 [Введение в эффективные системы глубокого обучения 2025-2026](https://github.com/mmp-effml-team/mmp_effml_fall_2025)
 
@@ -40,17 +39,17 @@
 
 | Номер | Дата | Тема | Материал | YouTube | RuTube |
 |:-----:|:----:|------|:--------:|:-------:|:------:|
-| 1 | 8 сентября | Архитектура GPU | [Презентация](Seminars/01-GPU/01-gpu-fundamentals.pdf) |  |  |
-| 2 | 15 сентября | Understanding GPU Performance | [Презентация](Seminars/02-GPU-Performance/02-gpu-performance.pdf) |  |  |
-| 3 | 22 сентября | Базовые методы ускорения обучения | [Презентация](Seminars/03-Efficient-Training-Basics/03-efficient-training-basics.pdf) |  |  |
-| 4 | 29 сентября | Linear Attention | [Презентация](Seminars/04-Linear-Attention/04-linear-attention.pdf), [Конспект](Seminars/04-Linear-Attention/04-linear-attention-notes.pdf), [Справочник по архитектурам](Seminars/04-Linear-Attention/04-architecture-reference.pdf) |  |  |
-| 5 | 6 октября | Квантизация и спарсификация | [Презентация](Seminars/05-Quantization/05-quantization.pdf) |  |  |
-| 6 | 13 октября | Дистилляция и спекулятивный декодинг | [Конспект](Seminars/06-SpecDec-Distill/06-specdec-distill.pdf) |  |  |
-| 7 | 20 октября | Системная оптимизация инференса LLM | [Ноутбук](Seminars/07-Batching-And-Inference/07-inference-and-batching.ipynb) |  |  |
-| 8 | 27 октября | Работа с большими моделями на одной GPU | [Презентация](Seminars/08-Large-Models/08-large-models.pdf) |  |  |
-| 9 | 3 ноября | Операция All-Reduce, DDP | [Презентация](Seminars/09-All-Reduce/09-ddp-allreduce.pdf) |  |  |
-| 10 | 10 ноября | Fully Sharded Data Parallel | [Презентация](Seminars/10-FSDP/10-fsdp.pdf) |  |  |
-| 11 | 17 ноября | GPU Clusters | [Презентация](Seminars/11-GPU-Clusters/11-gpu-clusters.pdf) |  |  |
+| 1 | 8 сентября | Архитектура GPU | [Презентация](Seminars/01-GPU/01-gpu-fundamentals.pdf) | [Запись](https://youtu.be/WG--jDxpxgU) | [Запись](https://rutube.ru/video/ec44423f9232255ab1c48d72b15ce15c/) |
+| 2 | 15 сентября | Understanding GPU Performance | [Презентация](Seminars/02-GPU-Performance/02-gpu-performance.pdf) | [Запись](https://youtu.be/mjGYjLNzkJg) | [Запись](https://rutube.ru/video/92891d672b9cb14a37a5760d0e4ecb8a/) |
+| 3 | 22 сентября | Базовые методы ускорения обучения | [Презентация](Seminars/03-Efficient-Training-Basics/03-efficient-training-basics.pdf) | [Запись](https://youtu.be/sorSxoj5tu8) | [Запись](https://rutube.ru/video/22d67a082afcdb3cfc4ab9a301725ab2/) |
+| 4 | 29 сентября | Linear Attention | [Презентация](Seminars/04-Linear-Attention/04-linear-attention.pdf), [Конспект](Seminars/04-Linear-Attention/04-linear-attention-notes.pdf), [Справочник по архитектурам](Seminars/04-Linear-Attention/04-architecture-reference.pdf) | [Запись](https://youtu.be/0XBlSfW965U) | [Запись](https://rutube.ru/video/f324fdd687bc7250b822136bd838dd5b/) |
+| 5 | 6 октября | Квантизация и спарсификация | [Презентация](Seminars/05-Quantization/05-quantization.pdf) | [Запись](https://youtu.be/Qk-MohNczFg) | [Запись](https://rutube.ru/video/48f18616a32d6e408d81ccda306b2546/) |
+| 6 | 13 октября | Дистилляция и спекулятивный декодинг | [Конспект](Seminars/06-SpecDec-Distill/06-specdec-distill.pdf) | [Запись](https://youtu.be/M6Jqwfc3TMk) | [Запись](https://rutube.ru/video/5696535187710f1900536be02d07f463/) |
+| 7 | 20 октября | Системная оптимизация инференса LLM | [Ноутбук](Seminars/07-Batching-And-Inference/07-inference-and-batching.ipynb) | [Запись](https://youtu.be/uXcnjKsiwsE) | [Запись](https://rutube.ru/video/56f6cfd9f77c45ecf9ee749584035eff/) |
+| 8 | 27 октября | Работа с большими моделями на одной GPU | [Презентация](Seminars/08-Large-Models/08-large-models.pdf) | [Запись](https://youtu.be/1fpxAFlGE6E) | [Запись](https://rutube.ru/video/2fc46dbb0ae60691555c51f48fd4f9de/) |
+| 9 | 3 ноября | Операция All-Reduce, DDP | [Презентация](Seminars/09-All-Reduce/09-ddp-allreduce.pdf) | [Запись](https://youtu.be/6DTfDuMh5wo) | [Запись](https://rutube.ru/video/bc57a06662f6af05be9881f9bc9263ea/) |
+| 10 | 10 ноября | Fully Sharded Data Parallel | [Презентация](Seminars/10-FSDP/10-fsdp.pdf) | [Запись](https://youtu.be/0MR6njbR7Es) | [Запись](https://rutube.ru/video/242b0782d8a0fa096ca076925e6e9b7d/) |
+| 11 | 17 ноября | GPU Clusters | [Презентация](Seminars/11-GPU-Clusters/11-gpu-clusters.pdf) | [Запись](https://youtu.be/tjlBLnNiMl4) | [Запись](https://rutube.ru/video/d578b66f7ca92cdb0144ae2529ee9b8e/) |
 | 12 | 24 ноября | Другие виды параллелизма: Tensor, Context, Expert и Pipeline Parallelism | [Презентация](Seminars/12-Parallelisms/12-parallelisms.pdf) |  |  |
 | 13 | 1 декабря | AutoML |  |  |  |
 | 14 | 8 декабря | RL-инфраструктура |  |  |  |
@@ -62,15 +61,15 @@
 
 | Номер | Дата | Тема | Материал | YouTube | RuTube |
 |:-----:|:----:|------|:--------:|:-------:|:------:|
-| 1 | 8 сентября | Введение в CUDA | [Ноутбук](Seminars/01-GPU/01-cuda.ipynb) |  |  |
-| 2 | 15 сентября | Профилирование в PyTorch | [Ноутбук](Seminars/02-GPU-Performance/02-profiling/profiling.ipynb) |  |  |
-| 3 | 22 сентября | Базовые методы ускорения обучения |  |  |  |
-| 4 | 29 сентября | Linear Attention | [Ноутбук](Seminars/04-Linear-Attention/04-linear-attention.ipynb), [Решения](Seminars/04-Linear-Attention/04-linear-attention-solutions.ipynb) |  |  |
-| 5 | 6 октября | Triton Introduction | [Ноутбук](Seminars/05-Quantization/05-triton.ipynb) |  |  |
-| 7 | 20 октября | Библиотеки для ускорения инференса | [Ноутбук](Seminars/07-Batching-And-Inference/07-inference-frameworks.ipynb) |  |  |
-| 8 | 27 октября | Граф вычислений с точки зрения эффективности | [Часть 1](Seminars/08-Large-Models/08-optimizers-memory.ipynb), [Часть 2](Seminars/08-Large-Models/08-cuda-streams.ipynb), [Часть 3](Seminars/08-Large-Models/08-autograd-function.ipynb) |  |  |
-| 9 | 3 ноября | Основы torch.distributed |  |  |  |
-| 10 | 10 ноября | FSDP2 изнутри | [Презентация](Seminars/10-FSDP/10-fsdp2-seminar.pdf) |  |  |
+| 1 | 8 сентября | Введение в CUDA | [Ноутбук](Seminars/01-GPU/01-cuda.ipynb) | [Запись](https://youtu.be/DuMDVovQKsI) | [Запись](https://rutube.ru/video/3908b81581037c79b32e0eb10edff65d/) |
+| 2 | 15 сентября | Профилирование в PyTorch | [Ноутбук](Seminars/02-GPU-Performance/02-profiling/profiling.ipynb) | [Запись](https://youtu.be/luXV3Iyh_bc) | [Запись](https://rutube.ru/video/8733d18d778f0b8256a1b0035cbeb828/) |
+| 3 | 22 сентября | Базовые методы ускорения обучения |  | [Запись](https://youtu.be/GQzm-kuwZIw) | [Запись](https://rutube.ru/video/c7583909f496d25afd72ebbdf955d3a2/) |
+| 4 | 29 сентября | Linear Attention | [Ноутбук](Seminars/04-Linear-Attention/04-linear-attention.ipynb), [Решения](Seminars/04-Linear-Attention/04-linear-attention-solutions.ipynb) | [Запись](https://youtu.be/E7O_nWptRlI) | [Запись](https://rutube.ru/video/7fa4a55ba544068a4bb1e998fc86977b/) |
+| 5 | 6 октября | Triton Introduction | [Ноутбук](Seminars/05-Quantization/05-triton.ipynb) | [Запись](https://youtu.be/twdUqCWE_lM) | [Запись](https://rutube.ru/video/4b59a7f1ae9f07d8350860f7e406c70b/) |
+| 7 | 20 октября | Библиотеки для ускорения инференса | [Ноутбук](Seminars/07-Batching-And-Inference/07-inference-frameworks.ipynb) | [Запись](https://youtu.be/f1PnEHEUSuw) | [Запись](https://rutube.ru/video/ee28827acf6c7ce4f6ab2be878f0df65/) |
+| 8 | 27 октября | Граф вычислений с точки зрения эффективности | [Часть 1](Seminars/08-Large-Models/08-optimizers-memory.ipynb), [Часть 2](Seminars/08-Large-Models/08-cuda-streams.ipynb), [Часть 3](Seminars/08-Large-Models/08-autograd-function.ipynb) | [Запись](https://youtu.be/SFc6ILNQam4) | [Запись](https://rutube.ru/video/5a6be8a2bab15c1c37db3b59e829ce26/) |
+| 9 | 3 ноября | Основы torch.distributed |  | [Запись](https://youtu.be/YBDZTXiQp7E) | [Запись](https://rutube.ru/video/cf2909938b756a627fc33ab0a7b9bfd8/) |
+| 10 | 10 ноября | FSDP2 изнутри | [Презентация](Seminars/10-FSDP/10-fsdp2-seminar.pdf) | [Запись](https://youtu.be/1dORb3HVsvM) | [Запись](https://rutube.ru/video/19dc112a1cd213248e9f5829999be31f/) |
 | 12 | 24 ноября | Параллелизмы в коде: DeviceMesh, TP, CP, EP, PP | [Презентация](Seminars/12-Parallelisms/12-parallelisms-seminar.pdf) |  |  |
 | 13 | 1 декабря | Neural Architecture Search |  |  |  |
 | 14 | 8 декабря | RL-инфраструктура |  |  |  |
@@ -135,7 +134,7 @@
 
 * В рамках курса студенты могут выполнить ряд внеучебных заданий и получить возможность переносить дедлайны заданий **не более чем на 21 день в сумме.**
 * Нельзя переносить дедлайны *первого* и *последнего* задания
-* Дедлайн переносится для всего ВУЗа сразу (ВМК/ФПМИ), для этого староста должен написать решение группы в чат курса
+* Дедлайн переносится для всего ВУЗа сразу, для этого староста должен написать решение группы в чат курса
 * Группа может попросить перенести дедлайн **до** получения льготы. При этом, если льгота получена в итоге не будет, то домашнее задание будет проверено как в обычные сроки
 * Чтобы задание было выполнено, студенты должны предоставить доказательство его выполнения в чат курса
 * Чтобы задание было зачтено, его должно выполнить **не менее 8 человек**
