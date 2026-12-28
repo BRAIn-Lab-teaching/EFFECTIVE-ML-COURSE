@@ -50,9 +50,9 @@
 | 9 | 3 ноября | Операция All-Reduce, DDP | [Презентация](%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%209/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%209.pdf) | [Запись](https://youtu.be/6DTfDuMh5wo) | [Запись](https://rutube.ru/video/bc57a06662f6af05be9881f9bc9263ea/) |
 | 10 | 10 ноября | Fully Sharded Data Parallel | [Презентация](%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%2010/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%2010.pdf) | [Запись](https://youtu.be/0MR6njbR7Es) | [Запись](https://rutube.ru/video/242b0782d8a0fa096ca076925e6e9b7d/) |
 | 11 | 17 ноября | GPU Clusters | [Презентация](%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%2011/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%2011.pdf) | [Запись](https://youtu.be/tjlBLnNiMl4) | [Запись](https://rutube.ru/video/d578b66f7ca92cdb0144ae2529ee9b8e/) |
-| 12 | 24 ноября | Другие виды параллелизма: Tensor, Context, Expert и Pipeline Parallelism | [Презентация](%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%2012/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%2012.pdf) |  |  |
-| 13 | 1 декабря | AutoML |  |  |  |
-| 14 | 8 декабря | RL-инфраструктура |  |  |  |
+| 12 | 24 ноября | Другие виды параллелизма: Tensor, Context, Expert и Pipeline Parallelism | [Презентация](%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%2012/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%2012.pdf) | [Запись](https://youtu.be/UG8rqqfLBRw) | [Запись](https://rutube.ru/video/6ded0f1dcd47c3f98ca5b20675282a45/) |
+| 13 | 1 декабря | AutoML |  | [Запись](https://youtu.be/v5n2jcBjqfY) | [Запись](https://rutube.ru/video/b40196be7b3daeb946a3bad23911e644/) |
+| 14 | 8 декабря | Данные и эффективность |  | [Запись](https://youtu.be/coDH18rlm8k) | [Запись](https://rutube.ru/video/2e9fa7cbd0a51e232a7c5084560f7358/) |
 | 15 | 15 декабря | Efficient DL in the Wild |  |  |  |
 
 ---
@@ -70,9 +70,9 @@
 | 8 | 27 октября | Граф вычислений с точки зрения эффективности | [Часть 1](%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%208/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%208.%20%D0%A7%D0%B0%D1%81%D1%82%D1%8C%201.ipynb), [Часть 2](%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%208/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%208.%20%D0%A7%D0%B0%D1%81%D1%82%D1%8C%202.ipynb), [Часть 3](%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%208/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%208.%20%D0%A7%D0%B0%D1%81%D1%82%D1%8C%203.ipynb) | [Запись](https://youtu.be/SFc6ILNQam4) | [Запись](https://rutube.ru/video/5a6be8a2bab15c1c37db3b59e829ce26/) |
 | 9 | 3 ноября | Основы torch.distributed |  | [Запись](https://youtu.be/YBDZTXiQp7E) | [Запись](https://rutube.ru/video/cf2909938b756a627fc33ab0a7b9bfd8/) |
 | 10 | 10 ноября | FSDP2 изнутри | [Презентация](%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%2010/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%2010.pdf) | [Запись](https://youtu.be/1dORb3HVsvM) | [Запись](https://rutube.ru/video/19dc112a1cd213248e9f5829999be31f/) |
-| 12 | 24 ноября | Параллелизмы в коде: DeviceMesh, TP, CP, EP, PP | [Презентация](%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%2012/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%2012.pdf) |  |  |
-| 13 | 1 декабря | Neural Architecture Search |  |  |  |
-| 14 | 8 декабря | RL-инфраструктура |  |  |  |
+| 12 | 24 ноября | Параллелизмы в коде: DeviceMesh, TP, CP, EP, PP | [Презентация](%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%2012/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%2012.pdf) | [Запись](https://youtu.be/OjqKvjAZeOs) | [Запись](https://rutube.ru/video/d0c01479e69a3c1c6a560fa732a4fca6/) |
+| 13 | 1 декабря | Neural Architecture Search |  | [Запись](https://youtu.be/PjD1noWTZXQ) | [Запись](https://rutube.ru/video/142140b4daaf5523d081a3e3daa2cc14/) |
+| 14 | 8 декабря | Данные и эффективность |  | [Запись](https://youtu.be/bn5Q5N2hnB8) | [Запись](https://rutube.ru/video/e1809c8b912b38836ef25455256131cd/) |
 
 ---
 
